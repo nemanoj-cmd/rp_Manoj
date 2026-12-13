@@ -61,7 +61,7 @@ def insert_product(conn, product):
             rowID of last succesful insert
     """
 
-    sql = '''INSERT INTO Proudcts(prod_id, vend_id, prod_name, prod_price, 
+    sql = '''INSERT INTO Products(prod_id, vend_id, prod_name, prod_price, 
              prod_desc) VALUES(?,?,?,?,?)'''
     cur = conn.cursor()
     cur.execute(sql, product)
